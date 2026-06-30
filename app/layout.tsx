@@ -28,23 +28,23 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-slate-50 text-slate-950 font-sans">
-        <div className="min-h-full">
-          <header className="border-b border-slate-200 bg-white/90 backdrop-blur">
+      <body className="min-h-full bg-transparent text-slate-50 font-sans">
+        <div className="min-h-full bg-transparent">
+          <header className="border-b border-white/10 bg-white/10 backdrop-blur-xl text-white">
             <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-              <Link href="/" className="text-lg font-semibold tracking-tight text-slate-950">
+              <Link href="/" className="text-lg font-semibold tracking-tight text-white">
                 Posts App
               </Link>
-              <nav className="flex items-center gap-4 text-sm font-medium text-slate-700">
-                <Link href="/" className="hover:text-slate-950">
+              <nav className="flex items-center gap-4 text-sm font-medium text-white/90">
+                <Link href="/" className="hover:text-white">
                   Posts
                 </Link>
-                <Link href="/posts/drafts" className="hover:text-slate-950">
+                <Link href="/posts/drafts" className="hover:text-white">
                   Drafts
                 </Link>
                 <Link
                   href="/posts/create"
-                  className="rounded-full border border-slate-300 px-4 py-2 text-slate-700 transition hover:bg-slate-100 hover:text-slate-950"
+                  className="rounded-full border border-white/30 bg-white/10 px-4 py-2 text-white transition hover:bg-white/20 hover:text-white"
                 >
                   Add Post
                 </Link>

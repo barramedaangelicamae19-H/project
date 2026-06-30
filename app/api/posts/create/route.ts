@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
-import prisma from "../../../lib/prisma";
+import getPrisma from "../../../lib/prisma";
 
 export async function POST(request: Request) {
+  const prisma = getPrisma();
   const formData = await request.formData();
   const title = formData.get("title");
   const content = formData.get("content");

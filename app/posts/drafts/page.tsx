@@ -1,6 +1,9 @@
-import prisma from "../../lib/prisma";
+import getPrisma from "../../lib/prisma";
+
+export const dynamic = "force-dynamic";
 
 async function getDraftPosts() {
+  const prisma = getPrisma();
   return prisma.post.findMany({
     where: { published: false },
     orderBy: { title: "asc" },
@@ -11,7 +14,7 @@ export default async function DraftsPage() {
   const drafts = await getDraftPosts();
 
   return (
-    <section className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
+    <section className="rounded-[2rem] border border-white/20 bg-white/90 p-8 shadow-xl shadow-purple-500/20 backdrop-blur-xl">
       <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div>
           <h1 className="text-3xl font-semibold text-slate-950">Drafts</h1>

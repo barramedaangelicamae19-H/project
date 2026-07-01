@@ -1,6 +1,7 @@
 {
   "name": "post_app",
   "version": "0.1.0",
+  "author": "angelicamaebarrameda",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",

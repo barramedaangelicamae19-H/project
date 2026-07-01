@@ -1,9 +1,9 @@
 import "dotenv/config";
-import { defineConfig } from "prisma/config";
+import path from "path";
 
-export default defineConfig({
-  schema: "prisma/schema.prisma",
+export default {
+  schema: path.join(__dirname, "schema.prisma"),
   datasource: {
-    url: process.env.DATABASE_URL,
+    url: process.env.DATABASE_URL || "mysql://root:@localhost:3306/mydb",
   },
-});
+};
